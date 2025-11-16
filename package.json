@@ -1,8 +1,9 @@
 {
-  "name": "ChatGPT_API",
+  "name": "genie_api",
   "version": "1.0.0",
   "description": "",
   "main": "server.js",
+  "type": "module",
   "scripts": {
     "chat": "clear && node chat.js",
     "image": "clear && node image.js",
@@ -21,6 +22,6 @@
     "mongoose": "^7.4.1",
     "multer": "^1.4.5-lts.1",
     "nodemon": "^3.0.1",
-    "openai": "^3.2.1"
+    "openai": "^6.9.0"
   }
 }

@@ -1,12 +1,12 @@
-const router = require("express").Router()
-const chatController = require('../controllers/chatController');
-const askText = chatController.askText;
-const getAllDialogs = chatController.getAllDialogs;
-const askImage = chatController.askImage;
+import { Router } from "express";
+import chatController from "../controllers/chatController.js";
 
-//create party
-router.post("/text", askText)
-router.post("/image", askImage)
-router.get("/all", getAllDialogs)
+const router = Router();
 
-module.exports = router
+const { askText, askImage, getAllDialogs } = chatController;
+
+router.post("/text", askText);
+router.post("/image", askImage);
+router.get("/all", getAllDialogs);
+
+export default router;
